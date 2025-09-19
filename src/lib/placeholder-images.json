@@ -1,3 +1,81 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-home",
+      "description": "Abstract image representing career technology and future opportunities.",
+      "imageUrl": "https://picsum.photos/seed/101/600/400",
+      "imageHint": "futuristic career tech"
+    },
+    {
+      "id": "job-listings-hero",
+      "description": "A person working on a laptop in a modern office.",
+      "imageUrl": "https://picsum.photos/seed/102/1200/400",
+      "imageHint": "modern office"
+    },
+    {
+      "id": "mentors-hero",
+      "description": "A diverse group of professionals in a meeting.",
+      "imageUrl": "https://picsum.photos/seed/103/1200/400",
+      "imageHint": "professionals meeting"
+    },
+    {
+      "id": "mentor-1",
+      "description": "Profile picture of a mentor.",
+      "imageUrl": "https://picsum.photos/seed/201/200/200",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "mentor-2",
+      "description": "Profile picture of a mentor.",
+      "imageUrl": "https://picsum.photos/seed/202/200/200",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "mentor-3",
+      "description": "Profile picture of a mentor.",
+      "imageUrl": "https://picsum.photos/seed/203/200/200",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "mentor-4",      "description": "Profile picture of a mentor.",
+      "imageUrl": "https://picsum.photos/seed/204/200/200",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "mentor-5",
+      "description": "Profile picture of a mentor.",
+      "imageUrl": "https://picsum.photos/seed/205/200/200",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "mentor-6",
+      "description": "Profile picture of a mentor.",
+      "imageUrl": "https://picsum.photos/seed/206/200/200",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "resources-hero",
+      "description": "A collection of books and a laptop on a desk.",
+      "imageUrl": "https://picsum.photos/seed/104/1200/400",
+      "imageHint": "learning resources"
+    },
+    {
+      "id": "dashboard-hero",
+      "description": "A person looking at a digital dashboard with charts and graphs.",
+      "imageUrl": "https://picsum.photos/seed/105/1200/400",
+      "imageHint": "digital dashboard"
+    },
+    {
+      "id": "resume-hero",
+      "description": "A stylized image of a resume document.",
+      "imageUrl": "https://picsum.photos/seed/106/1200/400",
+      "imageHint": "resume document"
+    },
+    {
+      "id": "heatmap-hero",
+      "description": "Abstract visualization of data points on a map.",
+      "imageUrl": "https://picsum.photos/seed/107/1200/400",
+      "imageHint": "data map"
+    }
+  ]
 }
