@@ -4,8 +4,8 @@ import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/componentsui/card';
-import { Bot, User, Briefcase, GraduationCap, Award, Plus, Trash2 } from 'lucide-react';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Bot, User, Briefcase, GraduationCap, Award } from 'lucide-react';
 
 export function ResumeEditor() {
   const [name, setName] = useState('Your Name');
